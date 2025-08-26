@@ -72,4 +72,5 @@ ATM-mini-project/
 ---
 
 ## 👨‍🎓 Author
-- Developed as a **mini-project for practicing Object-Oriented Programming in C++**.  
+- Developed as a **mini-project for practicing Object-Oriented Programming in C++**.
+- Developed by **Kawser Ahmed Ratul** 
